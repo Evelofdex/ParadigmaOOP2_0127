@@ -23,7 +23,8 @@ class pelajar : virtual public orang{
     }
 };
 class budi : public pekerja, public pelajar{
-
+    public:
+    
 };
 
 int main(){
