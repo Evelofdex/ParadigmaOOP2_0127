@@ -16,6 +16,10 @@ class pekerja : virtual public orang{
     }
 };
 
+class pelajar : virtual public orang{
+
+};
+
 int main(){
 
 }
