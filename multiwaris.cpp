@@ -10,7 +10,7 @@ class orang{
 };
 
 class pekerja : virtual public orang{
-
+    public:
 };
 
 int main(){
