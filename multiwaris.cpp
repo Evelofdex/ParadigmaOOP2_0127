@@ -30,5 +30,5 @@ class budi : public pekerja, public pelajar{
 };
 
 int main(){
-
+    budi a(12);
 }
