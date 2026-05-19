@@ -22,6 +22,9 @@ class pelajar : virtual public orang{
         cout << "Pelajar dibuat\n" << endl;
     }
 };
+class budi : public pekerja, public pelajar{
+
+};
 
 int main(){
 
