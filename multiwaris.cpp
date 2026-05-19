@@ -12,7 +12,7 @@ class orang{
 class pekerja : virtual public orang{
     public:
     pekerja(int pUmur) : orang(pUmur){
-        cout << "Pelajar dibuat\n" << endl;
+        cout << "Pekerja dibuat\n" << endl;
     }
 };
 
